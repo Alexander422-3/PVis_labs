@@ -1,0 +1,9 @@
+os: Windows 10 (10.0.26100)
+host: DESKTOP-NCKQK1R
+cpu: Intel64 Family 6 Model 183 Stepping 1, GenuineIntel
+cpu_physical: 14
+cpu_logical: 20
+ram_gb: 34.16
+python: 3.8.0
+opencv: 5.0.0
+numpy: 1.24.4
